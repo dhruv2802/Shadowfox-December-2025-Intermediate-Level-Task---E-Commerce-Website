@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JerseyStore - Jerseys</title>
+  <link rel="stylesheet" href="football.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>⚽ JerseyStore</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="jerseys.html">Jerseys</a>
+      <a href="about.html">About</a>
+      <a href="cart.html">Cart</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>Our Collection</h2>
+    <div class="jersey-grid">
+      <div class="jersey-card">
+        <img src="manchesterunited.png" alt="Manchester United Jersey" class="jersey">
+        <h3>Manchester United</h3>
+        <p>$79.99</p>
+        <button onclick="addToCart('Manchester United')">Add to Cart</button>
+      </div>
+
+      <div class="jersey-card">
+        <img src="barca.png" alt="Barcelona Jersey" class="jersey">
+        <h3>Barcelona</h3>
+        <p>$84.99</p>
+        <button onclick="addToCart('Barcelona')">Add to Cart</button>
+      </div>
+
+      <div class="jersey-card">
+        <img src="realmadrid.png" alt="Real Madrid Jersey" class="jersey">
+        <h3>Real Madrid</h3>
+        <p>$89.99</p>
+        <button onclick="addToCart('Real Madrid')">Add to Cart</button>
+      </div>
+
+      <div class="jersey-card">
+        <img src="liverpool.png" alt="Liverpool Jersey" class="jersey">
+        <h3>Liverpool</h3>
+        <p>$79.99</p>
+        <button onclick="addToCart('Liverpool')">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 JerseyStore. All rights reserved.</p>
+  </footer>
+</body>
+</html>
